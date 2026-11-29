@@ -13,7 +13,7 @@ export default function Breadcrumbs({ crumbs }: { crumbs: Crumb[] }) {
       '@type': 'ListItem',
       position: i + 1,
       name: c.label,
-      ...(c.path ? { item: `https://pages.dev${c.path}` } : {}),
+      ...(c.path ? { item: `https://velora-digital.pages.dev${c.path}` } : {}),
     })),
   }
 

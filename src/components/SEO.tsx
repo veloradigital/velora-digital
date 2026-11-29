@@ -9,7 +9,7 @@ interface SEOProps {
 }
 
 export default function SEO({ title, description, path, type = 'website', structuredData = [] }: SEOProps) {
-  const canonical = `https://pages.dev${path}`
+  const canonical = `https://velora-digital.pages.dev${path}`
 
   useEffect(() => {
     document.title = title
