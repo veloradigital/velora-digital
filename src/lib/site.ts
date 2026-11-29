@@ -9,7 +9,7 @@ export const SITE = {
   phoneHref: 'tel:+918983499404',
   email: 'adminvelora.digital@gmail.com',
   whatsapp: 'https://wa.me/918983499404',
-  area: 'Chakan, Pune, PCMC and Maharashtra',
+  area: 'Pune, Maharashtra, India',
 }
 
 export const NAV_LINKS = [

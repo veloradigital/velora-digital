@@ -7,6 +7,7 @@ export const organizationSchema = {
   description: SITE.description,
   url: SITE.url,
   areaServed: SITE.area,
+  telephone: SITE.phone,
 }
 
 export const localBusinessSchema = {
@@ -16,12 +17,7 @@ export const localBusinessSchema = {
   description: SITE.description,
   url: SITE.url,
   areaServed: SITE.area,
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: 'Chakan',
-    addressRegion: 'Maharashtra',
-    addressCountry: 'IN',
-  },
+  telephone: SITE.phone,
   knowsAbout: [
     'Google Business Profile Management',
     'Local SEO',
@@ -55,6 +51,8 @@ export function serviceSchema(name: string, description: string, path: string) {
       '@type': 'ProfessionalService',
       name: SITE.name,
       url: SITE.url,
+      areaServed: SITE.area,
+      telephone: SITE.phone,
     },
     areaServed: SITE.area,
   }
