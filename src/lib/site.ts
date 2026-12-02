@@ -2,7 +2,7 @@ export const SITE = {
   name: 'Velora Digital',
   tagline: 'Digital Marketing Agency in Chakan, Pune',
   description:
-    'Velora Digital is a digital marketing agency in Chakan, Pune, helping local businesses grow online with Google Business Profile management, Local SEO, SEO, AI Search optimization, Google Reviews, WhatsApp automation and conversion-focused websites.',
+    'Velora Digital is a results-driven digital marketing agency in Chakan, Pune helping businesses grow with Local SEO, Google Business Profile and AI Search.',
   url: 'https://velora-digital.pages.dev',
   location: 'Chakan, Pune, Maharashtra, India',
   phone: '+91 89834 99404',
