@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useLayoutEffect } from 'react'
 
 interface SEOProps {
   title: string
@@ -11,8 +11,12 @@ interface SEOProps {
 export default function SEO({ title, description, path, type = 'website', structuredData = [] }: SEOProps) {
   const canonical = `https://velora-digital.pages.dev${path}`
 
-  useEffect(() => {
+  // Apply title synchronously so it is set before the browser paints the page
+  useLayoutEffect(() => {
     document.title = title
+  }, [title])
+
+  useEffect(() => {
 
     const setMeta = (name: string, content: string, attr: 'name' | 'property' = 'name') => {
       let el = document.querySelector(`meta[${attr}="${name}"]`) as HTMLMetaElement | null
